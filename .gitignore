@@ -1,0 +1,21 @@
+# Java & Build Artifacts
+*.class
+*.jar
+*.war
+*.ear
+out/
+target/
+build/
+dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# JetBrains IDEs (PyCharm / IntelliJ IDEA) & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
