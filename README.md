@@ -15,6 +15,19 @@ Built to streamline routine workstation maintenance and system diagnostics on Wi
   - **System Health Telemetry (`scripts/system_health.py`):** Reports CPU, RAM, `C:\` disk usage, and cumulative network sent/received MB (uses `psutil` with a zero-dependency Windows `ctypes`/`netstat` fallback).
 - **Native Windows Executable Packaging:** Bundles the compiled JAR, `scripts/`, and a custom Java runtime image into a standalone Windows application via JDK `jpackage` (`build-scripts/build-windows.ps1`) so end users do not need a pre-installed JDK.
 
+## Screenshots
+
+### Main Window
+![PC Automation Command Center main window](docs/screenshots/gui-home.png)
+
+### Live Execution Console
+| Sort Downloads | Sort Documents |
+| --- | --- |
+| ![Sort Downloads execution output](docs/screenshots/sort-downloads.png) | ![Sort Documents execution output](docs/screenshots/sort-documents.png) |
+
+### System Health Telemetry
+![Check Health execution output](docs/screenshots/check-health.png)
+
 ## Architecture & Project Structure
 
 ```text
